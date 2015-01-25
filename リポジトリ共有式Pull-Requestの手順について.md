@@ -46,8 +46,9 @@ $ git commit -m "Update README.md"             # 変更をcommit
 $ git push origin issue1                # リモートにpush
 ```
 
-２. chiballののリポジトリを開いて、Create pull requestをクリックします。  
-３. ブランチを指定して、Create pull requestをクリックし、masterに対してプルリクを実行します。
+２. リポジトリを開いて、Pull Requestsをクリックします。
+３. New pull requestをクリックします。
+４. ブランチを指定して、Create pull requestをクリックし、masterに対してプルリクを実行します。
 
 ## Pull Requestの確認 ##
 
@@ -63,7 +64,7 @@ $ git checkout -b issue1 origin/issue1     # チェックアウト
 # ここから動作確認
 ```
 
-２. chiballののリポジトリを開いて、pull requestをクリックします。  
+２. リポジトリを開いて、Pull Requestsをクリックします。  
 ３. Margeをクリックし、masterに対してマージを実行します。
 
 ## マージ後にリモートブランチが消えてもgit branch -aに出てくる場合 ##
