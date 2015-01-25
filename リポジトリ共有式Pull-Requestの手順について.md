@@ -46,8 +46,8 @@ $ git commit -m "Update README.md"             # 変更をcommit
 $ git push origin issue1                # リモートにpush
 ```
 
-２. リポジトリを開いて、Pull Requestsをクリックします。
-３. New pull requestをクリックします。
+２. リポジトリを開いて、Pull Requestsをクリックします。  
+３. New pull requestをクリックします。  
 ４. ブランチを指定して、Create pull requestをクリックし、masterに対してプルリクを実行します。
 
 ## Pull Requestの確認 ##
