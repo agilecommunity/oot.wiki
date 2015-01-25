@@ -18,14 +18,12 @@ GitHubを利用する上で、参考にしてください。
 ### 新たにcloneする場合 ###
 
 ```
-#!shell
 $ git clone http://github.com/agilecommunity/oot  # ソースコードを取得
 ```
 
 ### 以前にcloneをしたことがある場合 ###
 
 ```
-#!shell
 $ git checkout master                               # 最新のリモートリポジトリを取得
 $ git branch -a                                          # ブランチを確認
 * master
@@ -39,7 +37,6 @@ $ git pull     # 手元のソースコードを最新化
 １. 以下のコマンドでブランチを作成し、 リモートにpushします。
 
 ```
-#!shell
 $ git branch     # 現在のブランチを確認
 * master
 $ git checkout -b issue1               # Pull Request用ブランチを作成
@@ -57,7 +54,6 @@ $ git push origin issue1                # リモートにpush
 １. 以下のコマンドでチェックアウトし、 動作を確認します。
 
 ```
-#!shell
 $ git fetch                                              # 変更を取得
 $ git branch -a                                          # ブランチを確認
 * master
@@ -73,7 +69,6 @@ $ git checkout -b issue1 origin/issue1     # チェックアウト
 ## マージ後にリモートブランチが消えてもgit branch -aに出てくる場合 ##
 
 ```
-#!shell
 $ git fetch --prune
 ```
 ## 参考 ##
