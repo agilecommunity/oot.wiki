@@ -60,18 +60,42 @@ $ git branch -a                                          # ブランチを確認
 * master
   remotes/origin/HEAD -> origin/master
   remotes/origin/master
+  remotes/origin/issue1
 $ git checkout -b issue1 origin/issue1     # チェックアウト
 # ここから動作確認
 ```
 
 ２. リポジトリを開いて、Pull Requestsをクリックします。  
-３. Margeをクリックし、masterに対してマージを実行します。
+３. Mergeをクリックし、masterに対してマージを実行します。
 
-## マージ後にリモートブランチが消えてもgit branch -aに出てくる場合 ##
+## ブランチの削除 ##
+
+マージが出来たら、もうブランチが不要になるので消しておきます。  
+リモートブランチの削除はプルリクエストの画面からもできます。
+
+```
+$ git checkout master
+$ git branch -d issue1      #ローカルブランチの削除
+$ git push origin :issue1   # リモートブランチの削除
+```
+リモートブランチが消えてもgit branch -aに出てくる場合は、以下のコマンドを実行します。
 
 ```
 $ git fetch --prune
 ```
+
+## 最初に戻る ##
+
+「ソースコードの取得」に戻り、手元のソースコードを最新化します。
+
+## トピックブランチで作業中に、master ブランチで変更があった場合 ##
+
+作業中のトピックブランチにいる状態で以下のコマンドを実行します。
+
+```
+$ git merge master
+```
+
 ## 参考 ##
 
 ▽超簡単にGitが理解できる「郵便局メソッド」を考えてみた！  
@@ -85,3 +109,6 @@ http://qiita.com/knt45/items/f42288a2fe453b795be4
 
 ▽Gitでリモートブランチを消してもgit branch -aに出てくる件  
 http://chulip.org/entry/20120516/1337132494
+
+▽Git の疑問。トピックブランチで作業中に、master ブランチで重要な変更が加えられた。どうすればよい？
+http://blog.inouetakuya.info/entry/20130602/1370173582
