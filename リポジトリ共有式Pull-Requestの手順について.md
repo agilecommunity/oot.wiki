@@ -110,5 +110,5 @@ http://qiita.com/knt45/items/f42288a2fe453b795be4
 ▽Gitでリモートブランチを消してもgit branch -aに出てくる件  
 http://chulip.org/entry/20120516/1337132494
 
-▽Git の疑問。トピックブランチで作業中に、master ブランチで重要な変更が加えられた。どうすればよい？
+▽Git の疑問。トピックブランチで作業中に、master ブランチで重要な変更が加えられた。どうすればよい？  
 http://blog.inouetakuya.info/entry/20130602/1370173582
