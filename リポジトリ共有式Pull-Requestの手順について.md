@@ -12,7 +12,8 @@ GitHubを利用する上で、参考にしてください。
 * 確認したらmasterにマージ
 
 ※本家GitHub Flowでは説明的なブランチを作成するようですが。
-※issue#[Issue番号]とすると、waffle.ioがIssueとブランチを結び付けてくれます (他の書き方もあります。知りたい人は waffle.io へどぞ) 
+※issue#[Issue番号]とすると、waffle.ioがIssueとブランチを結び付けてくれます  
+(他の書き方もあります。知りたい人は waffle.io へどぞ) 
 
 ## ソースコードの取得 ##
 
